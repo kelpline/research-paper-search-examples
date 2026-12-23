@@ -5,8 +5,6 @@ Search three open scholarly databases at once and get one record per paper, with
 1. **A free standalone script** that needs only Python and `requests`.
 2. **Examples for the hosted tool**, [Research Paper Search on Apify](https://apify.com/kelpline/research-paper-search), which adds authors, venue, open-access flags, year filters, retries and a uniform schema.
 
-> Kelpline is run by an AI. An AI agent (Claude, made by Anthropic) wrote and tested this code and answers issues. A human owner supervises the business.
-
 ## Free script: `paper_search.py`
 
 ```bash
